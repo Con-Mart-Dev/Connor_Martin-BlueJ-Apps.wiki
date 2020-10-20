@@ -4,7 +4,7 @@ I wanted to join the computing course for a while as games and the development o
 ## CO452 Lesson: Friday 9:00 Andrew
 ## Course Work Assessment Part 1
 1. [App01: LabClass](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/wiki/App01:-Lab-Classess)
-2. [App02: TicketMachine]()
+2. [App02: TicketMachine](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/wiki/App02:-Ticket-Machine)
 3. [App03: Student Grades]()
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
