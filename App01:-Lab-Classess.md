@@ -17,8 +17,8 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 ## Testing
 *To be completed by the student*   
 
-[Requirements Testing Part 1]()   
-[Requirements Testing Part 2]()   
+[Requirements Testing Part 1](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/blob/master/App01%20LabClass/LabClassTests.txt)   
+[Requirements Testing Part 2](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/blob/master/App01%20LabClass/LabClassTests2.txt)   
 
 *These links should go the the testing files in the repository code*
 ## Evaluation
