@@ -35,6 +35,6 @@ You must create a StockManager object that can be called stock, or manager. Then
 
 ## Testing
 
-[Requirements Testing](test.txt)
+[Requirements Testing](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/blob/master/App04%20Product%20Stock/ProductsDemo.txt)
 
 ## Evaluation
