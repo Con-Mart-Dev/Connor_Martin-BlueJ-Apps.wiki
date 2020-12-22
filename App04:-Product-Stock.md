@@ -18,13 +18,9 @@ The application must simulate the following features
 The program must use an ArrayList so that there is no limit to how many products can be added to stock. There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.
 For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list. Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
-## Design 
+### Testing
 
-![App03 Class Diagram](https://raw.githubusercontent.com/BNU-CO452/BlueJ-Apps/master/images/App03-classes.jpg)
+You must create a StockManager object that can be called stock, or manager. Then create a StockDemo object called demo and pass it the stock object as shown below
 
-## Testing
-
-[Requirements Testing Part 1](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/blob/master/App03%20StudentGrades/Grade1.txt) 
-
-## Evaluation
-*To be completed by the student*
+### Passing stock to the demo object
+(https://raw.githubusercontent.com/BNU-CO452/BlueJ-Apps/master/images/StockDemo.jpg)
