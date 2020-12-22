@@ -1,18 +1,32 @@
-## App02 TicketMachine (Due Week 4)
+## App02 Student Grades 
 ### Description
-This app is a simple simulation of a ticket machine where the user enter real money and is able to purchase a ticket
-### Requirements
-Edit your copy of **App02-ticketmachine** as a starting point and make it more realistic by offering tickets to three local stations
-1. Aylesbury costing £2.20
-2. Amersham costing £3.00
-3. High Wycombe costing £3.30</br>
-### Features
-1. Each ticket should have a destination, a cost and the date purchased.  
-2. Print all available Tickets
-3. Select one of the Tickets to buy
-4. Add methods to the TicketMachine so that a user can insert 10p, 20, £1.00 and £2.00 coins.  
-5. After each coin is inserted the machine should display the amount entered and the current balance.
+The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course. To complete a module the students must be awarded a mark of 40% or more.
 
+In this first version of the App you can assume that their will only ever be four modules, and no final grade can calculated unless the student has completed four modules.
+
+You can use an ArrayList to store 4 modules if you understand that concept, or you can simple have four attributes in a Course, one for each of the modules.
+
+### Requirements
+1. It can create a Student object.
+2. It can create a Course object.
+3. A student can be enrolled on a course.
+4. It can create a Module with a title, a module code and a percentage mark.
+5. A percentage mark can be awarded to a module
+6. Module details can be printed.
+7. Four modules can be added to a course.
+8. The details of the course and its modules can be printed
+9. A final grade can be calculated for a course consisting of 4 modules.
+10. The final grade and the marks for the four modules can be printed out for a student
+
+Marks are always whole numbers and they can be converted into grades using the following conversion table:-
+
+* Marks 0 - 39 = F
+* Marks 40 - 49 = D
+* Marks 50 - 59 = C
+* Marks 60 - 69 = B
+* Marks 70 - 100 = A
+
+## Design 
 
 ## Testing
 
