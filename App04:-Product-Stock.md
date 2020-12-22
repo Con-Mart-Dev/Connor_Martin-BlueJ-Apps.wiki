@@ -1,27 +1,21 @@
-## App02 Product Stock Control
+## App04 Product Stock Control
 ### Description
 The applications is used to keep track of the quantity of a set of products that are bought and sold.
 Each product must contain a name, and id and the quantity currently in stock.
 
 ### Requirements
-1. It can create a Student object.
-2. It can create a Course object.
-3. A student can be enrolled on a course.
-4. It can create a Module with a title, a module code and a percentage mark.
-5. A percentage mark can be awarded to a module
-6. Module details can be printed.
-7. Four modules can be added to a course.
-8. The details of the course and its modules can be printed
-9. A final grade can be calculated for a course consisting of 4 modules.
-10. The final grade and the marks for the four modules can be printed out for a student
+The application must simulate the following features
 
-Marks are always whole numbers and they can be converted into grades using the following conversion table:-
-
-* Marks 0 - 39 = F
-* Marks 40 - 49 = D
-* Marks 50 - 59 = C
-* Marks 60 - 69 = B
-* Marks 70 - 100 = A
+1. Add any number of new products to a stock list
+1. Accept delivery various quantities of existing products
+1. Sell quantities of products from stock
+1. Rename a product from the stock list based on ID
+1. Remove a product from the stock list based on ID
+1. Print a list of all products and their stock levels
+1. Print a list of products based on part of the product name
+1. Print a list of products whose stock levels are low
+The program must use an ArrayList so that there is no limit to how many products can be added to stock. There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.
+For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list. Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Design 
 
