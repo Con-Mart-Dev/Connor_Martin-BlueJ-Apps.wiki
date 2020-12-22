@@ -14,6 +14,7 @@ The application must simulate the following features
 1. Print a list of all products and their stock levels
 1. Print a list of products based on part of the product name
 1. Print a list of products whose stock levels are low
+
 The program must use an ArrayList so that there is no limit to how many products can be added to stock. There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.
 For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list. Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
