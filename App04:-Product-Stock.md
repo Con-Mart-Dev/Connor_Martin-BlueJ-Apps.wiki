@@ -1,1 +1,35 @@
-Test
+## App02 Product Stock Control
+### Description
+The applications is used to keep track of the quantity of a set of products that are bought and sold.
+Each product must contain a name, and id and the quantity currently in stock.
+
+### Requirements
+1. It can create a Student object.
+2. It can create a Course object.
+3. A student can be enrolled on a course.
+4. It can create a Module with a title, a module code and a percentage mark.
+5. A percentage mark can be awarded to a module
+6. Module details can be printed.
+7. Four modules can be added to a course.
+8. The details of the course and its modules can be printed
+9. A final grade can be calculated for a course consisting of 4 modules.
+10. The final grade and the marks for the four modules can be printed out for a student
+
+Marks are always whole numbers and they can be converted into grades using the following conversion table:-
+
+* Marks 0 - 39 = F
+* Marks 40 - 49 = D
+* Marks 50 - 59 = C
+* Marks 60 - 69 = B
+* Marks 70 - 100 = A
+
+## Design 
+
+![App03 Class Diagram](https://raw.githubusercontent.com/BNU-CO452/BlueJ-Apps/master/images/App03-classes.jpg)
+
+## Testing
+
+[Requirements Testing Part 1](https://github.com/Con-Mart-Dev/Connor_Martin-BlueJ-Apps/blob/master/App03%20StudentGrades/Grade1.txt) 
+
+## Evaluation
+*To be completed by the student*
