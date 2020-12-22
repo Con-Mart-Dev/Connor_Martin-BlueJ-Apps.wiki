@@ -28,7 +28,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Design 
 
-
+![App03 Class Diagram](https://raw.githubusercontent.com/BNU-CO452/BlueJ-Apps/master/images/App03-classes.jpg)
 
 ## Testing
 
